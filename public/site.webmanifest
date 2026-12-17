@@ -1,0 +1,22 @@
+{
+  "name": "MOONLESS — What If Earth Had No Moon?",
+  "short_name": "MOONLESS",
+  "description": "An interactive science field guide to a world without the Moon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070F",
+  "theme_color": "#05070F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
